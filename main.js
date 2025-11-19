@@ -1,33 +1,33 @@
 // Esercizio 1
 
-// let myPhone = {
-// marca: "Pixel",
-// modello: "Pixel 7",
-// androidVersion: 15,
-// rubrica: ["Mamma", "Irvin", "Miki"],
+let myPhone = {
+marca: "Pixel",
+modello: "Pixel 7",
+androidVersion: 15,
+rubrica: ["Mamma", "Irvin", "Miki"],
 
-// calls: function(call_name){
-//     console.log(`${call_name} mi sta chiamando`);
+calls: function(call_name){
+    console.log(`${call_name} mi sta chiamando`);
     
-// },
+},
 
-// addContact: function(nuovoContatto){
-//     this.rubrica.push(nuovoContatto);
-//     console.log(`Contatto ${nuovoContatto} aggiunto alla rubrica.`);
-//     },
+addContact: function(nuovoContatto){
+    this.rubrica.push(nuovoContatto);
+    console.log(`Contatto ${nuovoContatto} aggiunto alla rubrica.`);
+    },
     
-// showContacts: function(){
-//     console.log("Rubrica telefonica:");
-//     this.rubrica.forEach(function(contatto){
-//     console.log(contatto);});
-//     }
-// }
+showContacts: function(){
+    console.log("Rubrica telefonica:");
+    this.rubrica.forEach(function(contatto){
+    console.log(contatto);});
+    }
+}
 
-// myPhone.calls("Mamma");
-// myPhone.androidVersion = 16;
-// myPhone.addContact("Lisa");
-// myPhone.showContacts(); 
-// console.log(myPhone);
+myPhone.calls("Mamma");
+myPhone.androidVersion = 16;
+myPhone.addContact("Lisa");
+myPhone.showContacts(); 
+console.log(myPhone);
 
 
 // Esercizio 2
